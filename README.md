@@ -49,9 +49,20 @@ An architectural deep-dive portfolio focusing on CPython memory optimization, ru
 * **Functional Routing Architecture:** Engineering decoupled higher-order proxy gateways capable of accepting callable objects as operational arguments downstream (`map`, `filter`, `zip`).
 * **Functional Memory & Pipeline Optimization:** Utilizing `functools.reduce` for vertical data stream reductions along with the `operator` module (`itemgetter`, `attrgetter`) to eliminate stack frame compilation latency inside MLOps telemetry pipelines.
 
-<h3 align="left"><code>⚡ SECTION 7 : SCOPES, CLOSURES, AND DECORATORS (Lectures 97+) </code> <i>[In-Progress]</i></h3>
+📌 **SECTION 7 : SCOPES, CLOSURES, AND DECORATORS (Lectures 97-113)** ✅
 
-* **Namespace Resolution Telemetry:** Tracing local, non-local, global, and built-in namespace allocation layers (`LEGB rule`) across variable scopes.
+* **Namespace Resolution Telemetry:** Tracing local, non-local, global, and built-in namespace allocation layers (`LEGB rule`) across variable scopes and `nonlocal` state mutations.
+* **Closure State Encapsulation:** Trapping free variables inside private heap memory cells (`__closure__`) to maintain persistent, isolated state across function executions without global namespace pollution.
+* **Decorator Proxy Architecture:** Building function wrappers (`@wraps`) to inject cross-cutting telemetry, execution timers (`time.perf_counter`), and parameterized factory settings (`@retry`, `@timed`).
+* **In-Memory Caching & Memoization:** Optimizing recursive and compute-heavy pipelines using closure dictionaries and `functools.lru_cache` with bounded `maxsize` eviction policies.
+* **Callable Class Wrappers:** Implementing the `__call__` dunder method to transform stateful classes into callable function decorators.
+
+---
+
+⚡ **SECTION 8 : TUPLES AS DATA STRUCTURES AND NAMED TUPLES (Lectures 118-123)** *[In-Progress]*
+
+* **Immutable Data Records:** Leveraging tuples as fixed-schema, memory-efficient database rows with positional unpacking and structural integrity.
+
 
 
 
