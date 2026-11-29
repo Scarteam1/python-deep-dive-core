@@ -59,9 +59,17 @@ An architectural deep-dive portfolio focusing on CPython memory optimization, ru
 
 ---
 
-<h3 align="left"><code>⚡ SECTION 8 : TUPLES AS DATA STRUCTURES AND NAMED TUPLES (Lectures 118-123) </code>[In-Progress]</h3>
+<h3 align="left"><code>📌 SECTION 8 : TUPLES AS DATA STRUCTURES AND NAMED TUPLES (Lectures 118-123) </code>✅</h3>
 
-* **Immutable Data Records:** Leveraging tuples as fixed-schema, memory-efficient database rows with positional unpacking and structural integrity.
+* **Immutable Data Records:** Leveraging tuples as fixed-schema, memory-efficient database rows with positional unpacking (`*_`) and reference-level immutability locks.
+* **Named Tuple Class Factories:** Generating lightweight, self-documenting data structures via `collections.namedtuple` for readable dot-notation lookups and `._asdict()` serialization.
+* **Immutable State Mutation & Extension:** Updating locked tuple records safely via `._replace()` copies and extending existing schemas dynamically using `._fields` concatenation.
+
+---
+
+<h3 align="left"><code>⚡ **SECTION 9 : MODULES, PACKAGES AND NAMESPACES** </code>[In-Progress]</h3>
+
+* **Module Loading & Execution Lifecycle:** Exploring `sys.modules` caching, module import mechanics, and namespace isolation.
 
 
 
