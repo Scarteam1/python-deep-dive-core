@@ -3,7 +3,7 @@ import re
 
 def main():
     # If no number argument was passed, default to 61
-    milestone = "61"
+    milestone = "128"
     if len(sys.argv) > 1:
         milestone = sys.argv[1]  # FIX: Explicitly target the first input string word index
         
