@@ -67,7 +67,7 @@ An architectural deep-dive portfolio focusing on CPython memory optimization, ru
 
 ---
 
-<h3 align="left"><code>⚡ **SECTION 9 : MODULES, PACKAGES AND NAMESPACES** </code>[In-Progress]</h3>
+<h3 align="left"><code>⚡ SECTION 9 : MODULES, PACKAGES AND NAMESPACES </code>[In-Progress]</h3>
 
 * **Module Loading & Execution Lifecycle:** Exploring `sys.modules` caching, module import mechanics, and namespace isolation.
 
