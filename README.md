@@ -67,9 +67,12 @@ An architectural deep-dive portfolio focusing on CPython memory optimization, ru
 
 ---
 
-<h3 align="left"><code>⚡ SECTION 9 : MODULES, PACKAGES AND NAMESPACES </code>[In-Progress]</h3>
+<h3 align="left"><code>📌 SECTION 9 : MODULES, PACKAGES AND NAMESPACES (Lectures 129-144) </code>✅</h3>
 
-* **Module Loading & Execution Lifecycle:** Exploring `sys.modules` caching, module import mechanics, and namespace isolation.
+* **Module Lifecycle & Caching:** Tracing `ModuleType` heap allocation, `sys.modules` singleton caching, `sys.path` resolution order, and local `globals()` namespace binding across import variants.
+* **Execution Isolation (`__main__`):** Separating reusable library definitions from script execution entry points using the `if __name__ == "__main__":` runtime guard.
+* **Package Architecture & Relative Imports:** Structuring multi-tier packages and nested sub-packages with `__init__.py`, `__path__` inspection, and package-relative resolution (`.` / `..`).
+
 
 
 
