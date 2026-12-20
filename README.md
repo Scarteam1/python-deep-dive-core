@@ -73,6 +73,13 @@ An architectural deep-dive portfolio focusing on CPython memory optimization, ru
 * **Execution Isolation (`__main__`):** Separating reusable library definitions from script execution entry points using the `if __name__ == "__main__":` runtime guard.
 * **Package Architecture & Relative Imports:** Structuring multi-tier packages and nested sub-packages with `__init__.py`, `__path__` inspection, and package-relative resolution (`.` / `..`).
 
+---
+
+---
+
+<h3 align="left"><code>⚡ SECTION 10 : PYTHON UPDATES (Lectures 145-152) [In-Progress] </code>✅</h3>
+
+* **Modern Syntax & Runtime Features:** Mastering Structural Pattern Matching (`match / case`), union type operators (`|`), dictionary merge operators, and assignment expressions (`:=`).
 
 
 
