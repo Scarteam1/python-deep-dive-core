@@ -77,9 +77,17 @@ An architectural deep-dive portfolio focusing on CPython memory optimization, ru
 
 ---
 
-<h3 align="left"><code>⚡ SECTION 10 : PYTHON UPDATES (Lectures 145-152) [In-Progress] </code>✅</h3>
+<h3 align="left"><code> 📌 **SECTION 10 : PYTHON UPDATES (Lectures 145-152) </code>✅</h3>
 
-* **Modern Syntax & Runtime Features:** Mastering Structural Pattern Matching (`match / case`), union type operators (`|`), dictionary merge operators, and assignment expressions (`:=`).
+* **Structural Pattern Matching (`match / case`):** Unpacking sequence shapes and values cleanly without `if/elif` chains, using `case _:` wildcards and union type operators (`int | str`).
+* **Dictionary Merging & Safe String Stripping:** Combining configurations via `|` / `|=` (right-hand precedence) and removing exact substrings with `.removeprefix()` / `.removesuffix()` to avoid `.lstrip()` character-set bugs.
+* **Assignment Expressions & Signature Locks:** Recognizing walrus operator (`:=`) stream assignments and positional-only (`/`) library parameter separators.
+
+---
+
+<h3 align="left"><code>⚡ **SECTION 11 : EXTRAS & PRODUCTION CLI (Lectures 153-161)** *[In-Progress]*
+
+* **Deterministic Execution & CLI Tooling:** Reproducible random seed initialization (`random.seed`) and parameterized terminal execution via `argparse`.
 
 
 
