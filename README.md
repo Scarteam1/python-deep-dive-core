@@ -85,9 +85,11 @@ An architectural deep-dive portfolio focusing on CPython memory optimization, ru
 
 ---
 
-<h3 align="left"><code>⚡ **SECTION 11 : EXTRAS & PRODUCTION CLI (Lectures 153-161)** *[In-Progress]*
+<h3 align="left"><code> 📌 **SECTION 11 : EXTRAS & PRODUCTION CLI (Lectures 153-161) </code>✅</h3>
 
-* **Deterministic Execution & CLI Tooling:** Reproducible random seed initialization (`random.seed`) and parameterized terminal execution via `argparse`.
+* **Deterministic Execution (`random.seed`):** Locking pseudo-random number generators with fixed seeds (`random.seed(42)`) to ensure reproducible train/test splits, shuffling, and baseline evaluations.
+* **Production CLI Tooling (`sys.argv` & `argparse`):** Parsing positional arguments via `sys.argv` and building validated, self-documenting terminal flags (`--epochs`, `--env`) for automated Linux and MLOps scripts.
+
 
 
 
